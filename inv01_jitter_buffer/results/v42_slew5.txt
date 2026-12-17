@@ -1,0 +1,34 @@
+=== REAL (shift 5 ms)
+UPLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.705 (min 3.664)  |  3.780
+  Ewma           3.556 (min 3.000)  |  3.625
+  Histogram      3.627 (min 2.601)  |  3.741
+  HistogramPeak  3.623 (min 2.592)  |  3.758
+  Window         3.827 (min 2.983)  |  3.827
+  Selector       3.840 (min 3.068)  |  3.844
+  SelectorMix    3.864 (min 3.127)  |  3.869
+  SelectorMix - HistogramPeak: +0.240 [+0.150,+0.355]
+  SelectorMix - Selector: +0.024 [+0.004,+0.041]
+  SelectorMix - Window: +0.037 [-0.011,+0.083]
+DOWNLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.842 (min 3.715)  |  4.143
+  Ewma           4.014 (min 3.743)  |  4.139
+  Histogram      3.928 (min 3.729)  |  4.033
+  HistogramPeak  3.928 (min 3.729)  |  4.019
+  Window         4.051 (min 3.926)  |  4.052
+  Selector       4.089 (min 3.972)  |  4.095
+  SelectorMix    4.097 (min 3.966)  |  4.100
+  SelectorMix - HistogramPeak: +0.169 [+0.125,+0.214]
+  SelectorMix - Selector: +0.008 [+0.001,+0.015]
+  SelectorMix - Window: +0.046 [+0.012,+0.076]
+=== FAMILY v4.2
+v4 >= best baseline in 33/54 variants, within 0.02 in 44/54; mean diff +0.014, worst -0.216 at P,H,duty,mobile=(100, 280, 0.4, True), best +0.142 at (400, 280, 0.15, True)
+=== FAMILY v4 (same run settings)
+v4 >= best baseline in 26/54 variants, within 0.02 in 43/54; mean diff +0.001, worst -0.246 at P,H,duty,mobile=(100, 280, 0.4, True), best +0.118 at (400, 280, 0.15, True)
+=== SIMULATED fresh seeds
+A  Best MOS per method, setting tuned with hindsight per call (Bpl=25.1), mean over seeds
+  Bpl=25.1  wifi       -0.005 [-0.010,+0.001]
+  Bpl=25.1  congested  +0.017 [+0.004,+0.033]
+  Bpl=25.1  mobile     +0.012 [+0.002,+0.022]
+  Bpl=25.1  vpn        -0.020 [-0.022,-0.017]
+C  One fixed setting for all calls (Bpl=25.1): MOS | loss% | burst ratio | mouth-to-ear ms

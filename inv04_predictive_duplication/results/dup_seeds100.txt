@@ -1,0 +1,22 @@
+seeds=100..109  E-model MOS (higher = better); Wi-Fi bad 12% of time
+
+warning = none:   Wi-Fi only 4.198   always duplicate (100%) 4.321
+  budget  5%: random 4.206  reactive 4.224  predictive 4.203  combined 4.226   combined-reactive -0.005 [-0.009,-0.002]   predictive-random -0.004 [-0.007,-0.001]
+  budget 10%: random 4.212  reactive 4.251  predictive 4.209  combined 4.234   combined-reactive -0.017 [-0.023,-0.011]   predictive-random -0.003 [-0.006,+0.000]
+  budget 20%: random 4.223  reactive 4.283  predictive 4.224  combined 4.274   combined-reactive -0.010 [-0.017,-0.003]   predictive-random +0.001 [-0.003,+0.008]
+
+warning = now, clear:   Wi-Fi only 4.198   always duplicate (100%) 4.321
+  budget  5%: random 4.206  reactive 4.224  predictive 4.229  combined 4.233   combined-reactive +0.001 [-0.000,+0.003]   predictive-random +0.023 [+0.019,+0.027]
+  budget 10%: random 4.212  reactive 4.251  predictive 4.249  combined 4.254   combined-reactive +0.003 [+0.000,+0.006]   predictive-random +0.037 [+0.030,+0.044]
+  budget 20%: random 4.223  reactive 4.283  predictive 4.271  combined 4.287   combined-reactive +0.004 [+0.000,+0.009]   predictive-random +0.048 [+0.038,+0.061]
+
+warning = 300ms, clear:   Wi-Fi only 4.198   always duplicate (100%) 4.321
+  budget  5%: random 4.206  reactive 4.224  predictive 4.224  combined 4.232   combined-reactive +0.000 [-0.001,+0.001]   predictive-random +0.018 [+0.013,+0.022]
+  budget 10%: random 4.212  reactive 4.251  predictive 4.242  combined 4.251   combined-reactive +0.001 [-0.002,+0.004]   predictive-random +0.030 [+0.024,+0.035]
+  budget 20%: random 4.223  reactive 4.283  predictive 4.261  combined 4.284   combined-reactive +0.001 [-0.004,+0.006]   predictive-random +0.038 [+0.028,+0.049]
+
+warning = 300ms, noisy:   Wi-Fi only 4.198   always duplicate (100%) 4.321
+  budget  5%: random 4.206  reactive 4.224  predictive 4.214  combined 4.234   combined-reactive -0.004 [-0.007,-0.002]   predictive-random +0.007 [+0.004,+0.011]
+  budget 10%: random 4.212  reactive 4.251  predictive 4.226  combined 4.245   combined-reactive -0.006 [-0.011,-0.001]   predictive-random +0.013 [+0.009,+0.019]
+  budget 20%: random 4.223  reactive 4.283  predictive 4.245  combined 4.279   combined-reactive -0.004 [-0.010,+0.002]   predictive-random +0.022 [+0.015,+0.031]
+

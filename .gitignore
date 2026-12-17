@@ -1,0 +1,14 @@
+# Build output
+rjb/target/
+**/__pycache__/
+*.pyc
+
+# Regenerated data
+rjb/parity/data/
+*.wav
+
+# Local-only test files
+*.zip
+team_kit/results_*/
+collector/traces/selftest.csv
+collector/traces/devvm-test_*.csv

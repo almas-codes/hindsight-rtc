@@ -1,0 +1,31 @@
+7 real traces: wifi-bt-off_20261217-004533.csv, wifi-lps-low_20261217-004332.csv, wifi-vs-router_20261217-003758.csv, wifi_20261217-002058.csv, wifi_20261217-002406.csv, wifi_20261217-002714.csv, wifi_20261217-003022.csv
+
+Setting per method chosen on synthetic data only, then frozen:
+  Fixed=120  Ewma=8  Histogram=0.995  HistogramPeak=0.995  Window=0.999  Conformal=0.002  SpikeAware=0.002  PatternAware=0.002  Selector=100.0
+
+UPLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.705 (min 3.664)  |  3.780
+  Ewma           3.555 (min 3.051)  |  3.616
+  Histogram      3.549 (min 2.594)  |  3.698
+  HistogramPeak  3.540 (min 2.596)  |  3.644
+  Window         3.723 (min 2.867)  |  3.724
+  Conformal      3.730 (min 2.924)  |  3.730
+  SpikeAware     3.330 (min 2.790)  |  3.330
+  PatternAware   3.761 (min 2.928)  |  3.761
+  Selector       3.663 (min 2.956)  |  3.668
+  v4 - HistogramPeak: +0.123 [+0.013,+0.225]
+  v4 - Window: -0.060 [-0.141,+0.009]
+
+DOWNLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.842 (min 3.715)  |  4.143
+  Ewma           4.014 (min 3.744)  |  4.139
+  Histogram      3.921 (min 3.709)  |  4.033
+  HistogramPeak  3.919 (min 3.709)  |  4.010
+  Window         4.037 (min 3.908)  |  4.043
+  Conformal      3.993 (min 3.854)  |  3.993
+  SpikeAware     4.072 (min 3.921)  |  4.072
+  PatternAware   4.070 (min 3.936)  |  4.070
+  Selector       4.076 (min 3.985)  |  4.080
+  v4 - HistogramPeak: +0.157 [+0.126,+0.202]
+  v4 - Window: +0.039 [-0.003,+0.075]
+

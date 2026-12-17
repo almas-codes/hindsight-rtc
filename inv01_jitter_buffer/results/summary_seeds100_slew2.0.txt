@@ -1,0 +1,43 @@
+seeds=100..109 seconds=180 slew=2.0ms/pkt cap=None
+
+Q1  Extra mean delay of candidate vs comparator at equal late rate (ms, negative = candidate better)
+    comparator 'best' = best baseline per seed, tuned with hindsight. 95% bootstrap CI over seeds.
+  -- Conformal
+  wifi       late=0.05  vs best baseline    +7.0 [  +5.0,  +9.0]   vs Window    +5.8 [  +4.2,  +7.4]
+  wifi       late=0.02  vs best baseline   +36.2 [ +33.0, +39.3]   vs Window   +18.9 [ +16.8, +21.1]
+  wifi       late=0.01  vs best baseline   +30.2 [ +27.8, +32.5]   vs Window   +20.4 [ +18.1, +23.0]
+  congested  late=0.05  vs best baseline    -1.6 [  -2.5,  -0.6]   vs Window    -1.5 [  -1.9,  -1.1]
+  congested  late=0.02  vs best baseline    -2.5 [  -4.6,  -0.5]   vs Window    +1.4 [  +0.1,  +2.8]
+  congested  late=0.01  vs best baseline    -6.9 [ -11.8,  -2.4]   vs Window    +nan [  +nan,  +nan]
+  mobile     late=0.05  vs best baseline   +13.5 [ +10.5, +16.7]   vs Window   +11.4 [  +8.7, +14.1]
+  mobile     late=0.02  vs best baseline   +53.8 [ +48.1, +59.1]   vs Window   +31.0 [ +27.6, +34.1]
+  mobile     late=0.01  vs best baseline   +53.1 [ +45.7, +59.8]   vs Window   +20.3 [ +16.9, +23.7]
+  vpn        late=0.05  vs best baseline    +1.0 [  +0.7,  +1.2]   vs Window    +1.0 [  +0.7,  +1.2]
+  vpn        late=0.02  vs best baseline   +21.8 [ +19.2, +24.5]   vs Window   +18.1 [ +16.1, +20.1]
+  vpn        late=0.01  vs best baseline   +48.6 [ +45.3, +52.1]   vs Window   +25.9 [ +24.0, +27.4]
+  -- SpikeAware
+  wifi       late=0.05  vs best baseline    -0.2 [  -0.3,  -0.2]   vs Window    -1.4 [  -2.0,  -0.9]
+  wifi       late=0.02  vs best baseline    +4.0 [  +3.2,  +4.9]   vs Window   -12.9 [ -15.1, -10.6]
+  wifi       late=0.01  vs best baseline    +nan [  +nan,  +nan]   vs Window    +nan [  +nan,  +nan]
+  congested  late=0.05  vs best baseline    -0.5 [  -1.9,  +1.0]   vs Window    -0.4 [  -1.3,  +0.6]
+  congested  late=0.02  vs best baseline    -2.3 [  -4.7,  +0.3]   vs Window    +2.2 [  +0.5,  +3.8]
+  congested  late=0.01  vs best baseline    -6.6 [ -11.7,  -1.7]   vs Window    +nan [  +nan,  +nan]
+  mobile     late=0.05  vs best baseline    +2.5 [  +0.2,  +5.4]   vs Window    +0.3 [  -2.5,  +3.8]
+  mobile     late=0.02  vs best baseline    +3.3 [  +0.8,  +6.7]   vs Window   -19.5 [ -25.1, -14.3]
+  mobile     late=0.01  vs best baseline    +nan [  +nan,  +nan]   vs Window    +nan [  +nan,  +nan]
+  vpn        late=0.05  vs best baseline    +0.0 [  +0.0,  +0.1]   vs Window    +0.0 [  +0.0,  +0.1]
+  vpn        late=0.02  vs best baseline    +0.7 [  +0.5,  +0.8]   vs Window    -3.0 [  -4.0,  -2.2]
+  vpn        late=0.01  vs best baseline    +4.6 [  +3.8,  +5.6]   vs Window   -16.9 [ -20.2, -14.1]
+
+Q2  Achieved late rate (%) with one fixed setting across all scenarios (mean over seeds)
+  policy                   wifi  congested     mobile        vpn   mean delay ms | non-spike late % (SpikeAware only)
+  Conformal 0.05          5.02%      4.92%      4.94%      5.02%   55 / 81 / 108 / 48
+  Conformal 0.02          2.01%      1.94%      1.95%      2.01%   94 / 90 / 166 / 71
+  Conformal 0.01          1.00%      0.98%      0.96%      1.01%   132 / 95 / 201 / 102
+  SpikeAware 0.05         6.75%      4.98%      6.55%      5.64%   47 / 82 / 93 / 47 | 5.02 / 4.91 / 4.97 / 5.01
+  SpikeAware 0.02         3.79%      1.95%      3.54%      2.65%   49 / 90 / 102 / 49 | 2.01 / 1.93 / 1.99 / 2.00
+  SpikeAware 0.01         2.80%      0.96%      2.46%      1.65%   51 / 96 / 108 / 51 | 1.00 / 0.96 / 1.01 / 1.00
+  Window 0.99             1.51%      4.22%      1.74%      1.32%   89 / 84 / 143 / 63
+  Histogram 0.99          1.31%      2.08%      1.43%      1.08%   92 / 92 / 141 / 61
+  Ewma 4                  1.96%      2.37%      1.93%      1.18%   58 / 99 / 113 / 52
+  Fixed 40                1.45%     11.51%     38.80%      0.49%   80 / 80 / 81 / 80

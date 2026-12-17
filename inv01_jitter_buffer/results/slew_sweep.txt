@@ -1,0 +1,108 @@
+################ shift speed 2 ms per packet
+UPLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.705 (min 3.664)  |  3.780
+  Ewma           3.555 (min 3.051)  |  3.616
+  Histogram      3.549 (min 2.594)  |  3.698
+  HistogramPeak  3.540 (min 2.596)  |  3.644
+  Window         3.723 (min 2.867)  |  3.724
+  Selector       3.663 (min 2.956)  |  3.668
+  v4 - HistogramPeak: +0.123 [+0.013,+0.225]
+  v4 - Window: -0.060 [-0.141,+0.009]
+DOWNLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.842 (min 3.715)  |  4.143
+  Ewma           4.014 (min 3.744)  |  4.139
+  Histogram      3.921 (min 3.709)  |  4.033
+  HistogramPeak  3.919 (min 3.709)  |  4.010
+  Window         4.037 (min 3.908)  |  4.043
+  Selector       4.076 (min 3.985)  |  4.080
+  v4 - HistogramPeak: +0.157 [+0.126,+0.202]
+  v4 - Window: +0.039 [-0.003,+0.075]
+v4 >= best baseline in 23/54 variants, within 0.02 in 40/54; mean diff -0.023, worst -0.550 at P,H,duty,mobile=(100, 280, 0.4, True), best +0.119 at (400, 280, 0.15, True)
+A  Best MOS per method, setting tuned with hindsight per call (Bpl=25.1), mean over seeds
+  Bpl=25.1  wifi       -0.008 [-0.014,-0.002]
+  Bpl=25.1  congested  +0.006 [-0.008,+0.023]
+  Bpl=25.1  mobile     +0.008 [-0.002,+0.017]
+  Bpl=25.1  vpn        -0.023 [-0.025,-0.020]
+C  One fixed setting for all calls (Bpl=25.1): MOS | loss% | burst ratio | mouth-to-ear ms
+
+################ shift speed 5 ms per packet
+UPLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.705 (min 3.664)  |  3.780
+  Ewma           3.556 (min 3.000)  |  3.625
+  Histogram      3.627 (min 2.601)  |  3.741
+  HistogramPeak  3.623 (min 2.592)  |  3.758
+  Window         3.827 (min 2.983)  |  3.827
+  Selector       3.840 (min 3.068)  |  3.844
+  v4 - HistogramPeak: +0.217 [+0.144,+0.314]
+  v4 - Window: +0.013 [-0.016,+0.044]
+DOWNLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.842 (min 3.715)  |  4.143
+  Ewma           4.014 (min 3.743)  |  4.139
+  Histogram      3.928 (min 3.729)  |  4.033
+  HistogramPeak  3.928 (min 3.729)  |  4.019
+  Window         4.051 (min 3.926)  |  4.052
+  Selector       4.089 (min 3.972)  |  4.095
+  v4 - HistogramPeak: +0.161 [+0.121,+0.206]
+  v4 - Window: +0.039 [+0.011,+0.062]
+v4 >= best baseline in 26/54 variants, within 0.02 in 43/54; mean diff +0.001, worst -0.246 at P,H,duty,mobile=(100, 280, 0.4, True), best +0.118 at (400, 280, 0.15, True)
+A  Best MOS per method, setting tuned with hindsight per call (Bpl=25.1), mean over seeds
+  Bpl=25.1  wifi       -0.007 [-0.013,-0.001]
+  Bpl=25.1  congested  +0.006 [-0.007,+0.022]
+  Bpl=25.1  mobile     +0.008 [-0.002,+0.018]
+  Bpl=25.1  vpn        -0.022 [-0.026,-0.019]
+C  One fixed setting for all calls (Bpl=25.1): MOS | loss% | burst ratio | mouth-to-ear ms
+
+################ shift speed 10 ms per packet
+UPLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.705 (min 3.664)  |  3.780
+  Ewma           3.559 (min 2.985)  |  3.629
+  Histogram      3.645 (min 2.599)  |  3.748
+  HistogramPeak  3.645 (min 2.590)  |  3.793
+  Window         3.858 (min 3.055)  |  3.858
+  Selector       3.893 (min 3.168)  |  3.896
+  v4 - HistogramPeak: +0.248 [+0.166,+0.368]
+  v4 - Window: +0.035 [+0.009,+0.067]
+DOWNLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.842 (min 3.715)  |  4.143
+  Ewma           4.014 (min 3.743)  |  4.139
+  Histogram      3.937 (min 3.747)  |  4.033
+  HistogramPeak  3.945 (min 3.747)  |  4.040
+  Window         4.070 (min 3.948)  |  4.072
+  Selector       4.110 (min 3.953)  |  4.114
+  v4 - HistogramPeak: +0.165 [+0.115,+0.218]
+  v4 - Window: +0.040 [+0.009,+0.066]
+v4 >= best baseline in 26/54 variants, within 0.02 in 42/54; mean diff +0.009, worst -0.119 at P,H,duty,mobile=(100, 280, 0.4, True), best +0.149 at (400, 280, 0.15, True)
+A  Best MOS per method, setting tuned with hindsight per call (Bpl=25.1), mean over seeds
+  Bpl=25.1  wifi       -0.008 [-0.013,-0.001]
+  Bpl=25.1  congested  +0.009 [-0.003,+0.024]
+  Bpl=25.1  mobile     +0.008 [-0.002,+0.018]
+  Bpl=25.1  vpn        -0.022 [-0.026,-0.019]
+C  One fixed setting for all calls (Bpl=25.1): MOS | loss% | burst ratio | mouth-to-ear ms
+
+################ shift speed 20 ms per packet
+UPLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.705 (min 3.664)  |  3.780
+  Ewma           3.560 (min 2.982)  |  3.630
+  Histogram      3.655 (min 2.599)  |  3.751
+  HistogramPeak  3.659 (min 2.589)  |  3.809
+  Window         3.874 (min 3.082)  |  3.874
+  Selector       3.917 (min 3.220)  |  3.923
+  v4 - HistogramPeak: +0.258 [+0.170,+0.393]
+  v4 - Window: +0.043 [+0.013,+0.081]
+DOWNLOAD  frozen-setting MOS (mean, min over traces)  |  best-in-hindsight MOS
+  Fixed          3.842 (min 3.715)  |  4.143
+  Ewma           4.014 (min 3.743)  |  4.139
+  Histogram      3.940 (min 3.753)  |  4.033
+  HistogramPeak  3.952 (min 3.753)  |  4.049
+  Window         4.078 (min 3.959)  |  4.079
+  Selector       4.125 (min 3.973)  |  4.129
+  v4 - HistogramPeak: +0.173 [+0.123,+0.233]
+  v4 - Window: +0.047 [+0.015,+0.073]
+v4 >= best baseline in 26/54 variants, within 0.02 in 43/54; mean diff +0.013, worst -0.096 at P,H,duty,mobile=(100, 280, 0.15, False), best +0.157 at (400, 280, 0.15, True)
+A  Best MOS per method, setting tuned with hindsight per call (Bpl=25.1), mean over seeds
+  Bpl=25.1  wifi       -0.008 [-0.014,-0.002]
+  Bpl=25.1  congested  +0.008 [-0.005,+0.023]
+  Bpl=25.1  mobile     +0.008 [-0.001,+0.018]
+  Bpl=25.1  vpn        -0.022 [-0.026,-0.019]
+C  One fixed setting for all calls (Bpl=25.1): MOS | loss% | burst ratio | mouth-to-ear ms
+

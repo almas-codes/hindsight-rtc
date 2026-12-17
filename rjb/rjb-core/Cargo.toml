@@ -1,0 +1,7 @@
+[package]
+name = "rjb-core"
+version = "0.1.0"
+edition = "2021"
+description = "Replay Jitter Buffer: blends many jitter buffers by how each would have done on the real packet arrivals"
+
+[dependencies]

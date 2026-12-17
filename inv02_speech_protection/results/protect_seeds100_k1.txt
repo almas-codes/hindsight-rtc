@@ -1,0 +1,22 @@
+seeds=100..109  copy offset=1 packet(s)  quality = mean LSD dB on active speech (lower = better)
+
+wifi: frames needing concealment 2.2%   LSD none 0.457  full 0.389
+  B=10%  gap recovered: random  10.4% (uses 10%)  energy  13.6% (uses 10%)  onset  21.3% (uses 10%)  conceal  11.9% (uses 10%)   conceal - onset: -9.3 pts [-16.7,-1.8]
+  B=20%  gap recovered: random  19.9% (uses 20%)  energy  28.1% (uses 20%)  onset  36.3% (uses 20%)  conceal  25.0% (uses 20%)   conceal - onset: -11.3 pts [-19.9,-1.0]
+  B=30%  gap recovered: random  30.2% (uses 30%)  energy  37.6% (uses 29%)  onset  42.9% (uses 30%)  conceal  39.2% (uses 30%)   conceal - onset: -3.7 pts [-13.5,+5.5]
+
+congested: frames needing concealment 2.9%   LSD none 0.705  full 0.628
+  B=10%  gap recovered: random  10.0% (uses 10%)  energy  15.2% (uses 10%)  onset  16.9% (uses 10%)  conceal  14.0% (uses 10%)   conceal - onset: -3.0 pts [-9.6,+4.2]
+  B=20%  gap recovered: random  22.8% (uses 20%)  energy  30.0% (uses 20%)  onset  32.5% (uses 20%)  conceal  29.2% (uses 20%)   conceal - onset: -3.3 pts [-11.4,+5.6]
+  B=30%  gap recovered: random  30.8% (uses 30%)  energy  42.0% (uses 29%)  onset  43.0% (uses 30%)  conceal  40.8% (uses 30%)   conceal - onset: -2.2 pts [-9.5,+4.6]
+
+mobile: frames needing concealment 2.3%   LSD none 0.572  full 0.454
+  B=10%  gap recovered: random  11.9% (uses 10%)  energy  14.6% (uses 10%)  onset  18.4% (uses 10%)  conceal  12.6% (uses 10%)   conceal - onset: -5.8 pts [-12.0,+0.7]
+  B=20%  gap recovered: random  21.5% (uses 20%)  energy  27.8% (uses 20%)  onset  33.7% (uses 20%)  conceal  29.8% (uses 20%)   conceal - onset: -3.9 pts [-9.0,+0.7]
+  B=30%  gap recovered: random  32.4% (uses 30%)  energy  39.7% (uses 29%)  onset  42.7% (uses 30%)  conceal  39.4% (uses 30%)   conceal - onset: -3.2 pts [-9.7,+3.0]
+
+vpn: frames needing concealment 1.9%   LSD none 0.397  full 0.375
+  B=10%  gap recovered: random  10.6% (uses 10%)  energy  15.8% (uses 10%)  onset  20.9% (uses 10%)  conceal  15.6% (uses 10%)   conceal - onset: -5.3 pts [-20.4,+11.3]
+  B=20%  gap recovered: random  26.8% (uses 20%)  energy  25.6% (uses 20%)  onset  46.7% (uses 20%)  conceal  33.5% (uses 20%)   conceal - onset: -13.3 pts [-29.2,+2.1]
+  B=30%  gap recovered: random  32.5% (uses 30%)  energy  38.2% (uses 29%)  onset  54.5% (uses 30%)  conceal  43.5% (uses 30%)   conceal - onset: -11.0 pts [-25.9,+4.2]
+

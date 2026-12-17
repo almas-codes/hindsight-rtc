@@ -1,0 +1,32 @@
+seeds=0..9  E-model MOS (1-4.5), late packets counted as lost
+
+A  Best MOS per method, setting tuned with hindsight per call (Bpl=25.1), mean over seeds
+  scenario        Fixed       Ewma  Histogram     Window  Conformal SpikeAware
+  wifi            4.241      4.239      4.234      4.228      4.202      4.108
+  congested       4.281      4.289      4.245      4.138      4.312      4.311
+  mobile          4.178      4.168      4.140      4.113      4.030      4.148
+  vpn             4.297      4.289      4.266      4.267      4.267      4.248
+
+B  SpikeAware minus best baseline (both tuned with hindsight), MOS, 95% CI over seeds
+  Bpl=10.0  wifi       -0.523 [-0.599,-0.450]
+  Bpl=10.0  congested  +0.002 [-0.022,+0.026]
+  Bpl=10.0  mobile     -0.182 [-0.230,-0.134]
+  Bpl=10.0  vpn        -0.172 [-0.188,-0.155]
+  Bpl=25.1  wifi       -0.135 [-0.154,-0.116]
+  Bpl=25.1  congested  +0.017 [+0.001,+0.034]
+  Bpl=25.1  mobile     -0.035 [-0.047,-0.023]
+  Bpl=25.1  vpn        -0.050 [-0.054,-0.045]
+  Bpl=40.0  wifi       -0.071 [-0.081,-0.061]
+  Bpl=40.0  congested  +0.014 [+0.003,+0.026]
+  Bpl=40.0  mobile     -0.015 [-0.023,-0.009]
+  Bpl=40.0  vpn        -0.026 [-0.029,-0.024]
+
+C  One fixed setting for all calls (Bpl=25.1): MOS | loss% | burst ratio | mouth-to-ear ms
+  SpikeAware 0.05  wifi: 3.55 | 7.9 | 1.4 | 87   congested: 3.74 | 5.9 | 2.2 | 120   mobile: 3.59 | 7.4 | 1.4 | 129   vpn: 3.73 | 6.6 | 1.2 | 87
+  SpikeAware 0.02  wifi: 3.88 | 5.0 | 1.8 | 89   congested: 4.12 | 2.9 | 2.0 | 129   mobile: 3.94 | 4.4 | 1.8 | 138   vpn: 4.05 | 3.6 | 1.4 | 89
+  SpikeAware 0.01  wifi: 3.99 | 4.0 | 2.1 | 92   congested: 4.23 | 1.9 | 1.9 | 134   mobile: 4.06 | 3.4 | 2.2 | 145   vpn: 4.16 | 2.7 | 1.6 | 91
+  Conformal 0.02   wifi: 4.12 | 2.9 | 1.9 | 142   congested: 4.13 | 2.9 | 1.9 | 128   mobile: 4.02 | 2.9 | 1.9 | 194   vpn: 4.13 | 2.9 | 1.5 | 115
+  Histogram 0.99   wifi: 4.20 | 2.2 | 2.2 | 139   congested: 4.09 | 3.2 | 2.5 | 132   mobile: 4.14 | 2.4 | 2.2 | 175   vpn: 4.22 | 2.0 | 1.8 | 103
+  Histogram 0.98   wifi: 4.09 | 3.2 | 2.2 | 110   congested: 3.93 | 4.4 | 2.8 | 127   mobile: 4.07 | 3.3 | 2.0 | 148   vpn: 4.15 | 2.7 | 1.5 | 92
+  Ewma 4           wifi: 4.10 | 3.1 | 2.7 | 99   congested: 4.07 | 3.2 | 3.1 | 139   mobile: 4.11 | 2.9 | 2.5 | 151   vpn: 4.21 | 2.1 | 1.8 | 93
+  Window 0.99      wifi: 4.17 | 2.5 | 2.1 | 136   congested: 3.78 | 5.5 | 2.9 | 122   mobile: 4.11 | 2.7 | 2.0 | 176   vpn: 4.20 | 2.2 | 1.7 | 105

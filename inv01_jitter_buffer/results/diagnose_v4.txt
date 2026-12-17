@@ -1,0 +1,20 @@
+REAL UPLOAD (7 cases)
+  actual v4            3.663
+  virtual (no lag)     3.797   -> switching lag costs        +0.134
+  best single expert   3.868   -> picking costs              +0.071
+  cost-ranked expert   3.868   -> score mismatch costs       +0.000
+  memory 2s/5s/10s/20s 3.820 / 3.709 / 3.663 / 3.686
+  switches per call    17
+  best expert per case: Fixed, Conformal, PatternAware, Conformal, PatternAware, PatternAware, PatternAware
+  cost-ranked per case: Fixed, Conformal, PatternAware, Conformal, PatternAware, PatternAware, PatternAware
+
+WORST STALL VARIANTS (12 cases)
+  actual v4            3.235
+  virtual (no lag)     3.427   -> switching lag costs        +0.193
+  best single expert   3.443   -> picking costs              +0.016
+  cost-ranked expert   3.432   -> score mismatch costs       +0.011
+  memory 2s/5s/10s/20s 3.240 / 3.236 / 3.235 / 3.258
+  switches per call    27
+  best expert per case: Histogram, Histogram, Conformal, HistogramPeak, HistogramPeak, Conformal, Histogram, Histogram, Histogram, Histogram, Ewma, Ewma
+  cost-ranked per case: Conformal, Histogram, Conformal, Conformal, HistogramPeak, Conformal, Histogram, Histogram, Histogram, Ewma, Ewma, Ewma
+

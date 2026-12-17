@@ -1,0 +1,11 @@
+[package]
+name = "rjb-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rjb"
+path = "src/main.rs"
+
+[dependencies]
+rjb-core = { path = "../rjb-core" }
