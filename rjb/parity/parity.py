@@ -41,7 +41,7 @@ for path in traces:
             f.write("send_ms,arrival_ms\n")
             for x, y in zip(s, a):
                 f.write(f"{float(x)!r},{'' if np.isnan(y) else repr(float(y))}\n")
-        py_play = playout(SelectorMix(temp=100.0), s, a, float(SLEW), None)
+        py_play = playout(SelectorMix(temp=300.0), s, a, float(SLEW), None)  # = Rust RJB_TEMPERATURE
         py_mos = score(s, a, py_play, 25.1)[0]
         dump = os.path.join(DATA, name + "_rust.csv")
         out = subprocess.run([CLI, "replay", csv_path, "--slew", SLEW, "--dump", dump],

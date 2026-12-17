@@ -12,6 +12,8 @@ use crate::experts::{default_experts, Policy};
 pub const LATE_COST: f64 = 95.0 / 25.1 * 100.0;
 pub const OTHER_MS: f64 = 40.0;
 pub const START_OFFSET_MS: f64 = 80.0;
+/// Blend temperature of RJB v4.2 (Python `SelectorMix(temp=300)`).
+pub const RJB_TEMPERATURE: f64 = 300.0;
 
 pub struct Selector {
     experts: Vec<Box<dyn Policy + Send>>,
@@ -28,9 +30,10 @@ pub struct Selector {
 }
 
 impl Selector {
-    /// RJB v4.2: blend with temperature 100, ~10 s memory.
+    /// RJB v4.2: blend with temperature 300 (the setting chosen by the research's
+    /// tuning on simulated data and used for all reported results), ~10 s memory.
     pub fn rjb(slew: f64) -> Self {
-        Self::new(slew, Some(100.0))
+        Self::new(slew, Some(RJB_TEMPERATURE))
     }
     /// v4: follow the best expert with margin 100.
     pub fn follow_best(slew: f64) -> Self {
